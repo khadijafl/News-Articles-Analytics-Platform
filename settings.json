@@ -1,0 +1,13 @@
+{
+  "python.analysis.extraPaths": [
+    "./ingestion",
+    "./orchestration",
+    "./transformation",
+    "./datalake",
+    "./quality",
+    "./scrapers"
+  ],
+  "python.analysis.diagnosticSeverityOverrides": {
+    "reportMissingImports": "none"
+  }
+}

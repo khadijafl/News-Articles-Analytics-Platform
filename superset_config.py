@@ -1,0 +1,1 @@
+SQLALCHEMY_DATABASE_URI = 'postgresql+psycopg2://admin:admin@postgres:5432/news_dw'
